@@ -1,0 +1,41 @@
+{
+  "targetRepo": {
+    "url": "https://github.com/CortexLM/cortex-ide.git",
+    "ref": "main",
+    "dir": "./target/cortex-ide",
+    "installCommand": ["npm", "install"],
+    "launchCommand": ["npm", "run", "tauri:dev"]
+  },
+  "bountyRepo": {
+    "owner": "PlatformNetwork",
+    "repo": "bounty-challenge",
+    "project": "ide",
+    "exampleIssueNumber": 27016
+  },
+  "pollIntervalMinutes": 30,
+  "artifactsDir": "./artifacts",
+  "stateFile": "./.state/cortex-bug-bot-state.json",
+  "runtime": {
+    "mcpHost": "127.0.0.1",
+    "mcpPort": 4000,
+    "startTimeoutMs": 600000,
+    "missionTimeoutMs": 90000,
+    "screenRecordingMaxSeconds": 90,
+    "recordingDisplay": 1
+  },
+  "github": {
+    "tokenEnv": "GITHUB_CLASSIC_TOKEN",
+    "usernameEnv": "GITHUB_USERNAME",
+    "evidenceRepoEnv": "GITHUB_EVIDENCE_REPO",
+    "evidenceRepoDefaultName": "cortex-bug-bot-evidence",
+    "evidenceBranch": "main",
+    "candidateSearchSize": 15,
+    "duplicateThreshold": 0.58
+  },
+  "submission": {
+    "mode": "github-web",
+    "headless": false,
+    "playwrightUserDataDir": "./.state/playwright-github",
+    "newIssueUrl": "https://github.com/PlatformNetwork/bounty-challenge/issues/new"
+  }
+}

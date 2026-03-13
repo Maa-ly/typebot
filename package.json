@@ -1,0 +1,22 @@
+{
+  "name": "cortex-bug-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "once": "tsx src/index.ts once",
+    "watch": "tsx src/index.ts watch",
+    "test": "node --import tsx --test src/**/*.test.ts"
+  },
+  "dependencies": {
+    "playwright": "^1.54.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.5",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.3"
+  }
+}
+

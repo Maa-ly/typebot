@@ -1,0 +1,7 @@
+{
+  "submission": {
+    "mode": "draft"
+  },
+  "artifactsDir": "./artifacts/local-draft",
+  "stateFile": "./.state/cortex-bug-bot-local-state.json"
+}
